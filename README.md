@@ -1,6 +1,6 @@
 # HCL_CALC_WITH_HISTORY
-Add, subtract, multiply and divide, with each operation in its own class. Keep a history of the answers, and refuse to divide by zero.
-**--------------------------------------------------------------------------------------------------------------------**
+Add, subtract, multiply and divide, with each operation in its own class. Keep a history of the answers, and refuse to divide by zero.\
+**--------------------------------------------------------------------------------------------------------------------**\
 **Calculator with history:**
 
 **Calculator Class:**
@@ -29,7 +29,7 @@ Possible ways of crashing :
 1.diviidng by zero 
 2.when number input is wrong
 
-**------------------------------------------------------------------------------------------------------------------------**
+**------------------------------------------------------------------------------------------------------------------------**\
 **Main Class:**
  1.Object creation
  2.While loop: method call
